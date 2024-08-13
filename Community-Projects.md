@@ -1,5 +1,3 @@
-# Identus Community Projects
-
 This page presents use case projects and tools that implement or are compatible with Hyperledger Identus. These resources, spanning diverse fields, can provide valuable reference points and inspiration for those aiming to integrate Identus into their development efforts or specific use cases.
 
 >[!IMPORTANT]

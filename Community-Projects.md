@@ -25,6 +25,7 @@ This page presents use case projects and tools that implement or are compatible 
 * Light and Dark Modes: Switch between modes to suit your preference.
 * Easy Wallet Reset: Clear wallet local storage with one click to start a new testing session.
 
+
 - **[Socious](https://socious.io//)**
 
   Socious is a decentralized talent marketplace that leverages Hyperledger Identus to issue verified certificates, eliminating the need for background checks. Companies and educational institutions use Socious to issue KYC verifiable credentials as well as work and educational certificates. Using AI, we connect talent with impactful jobs based on verified experience, empowering individuals and organizations to drive positive social and environmental change.

@@ -19,7 +19,7 @@ This page presents use case projects and tools that implement or are compatible 
 
   The PRISM sandbox is a developer's tool that accelerates application development with PRISM Agents and Wallet SDKs. It provides powerful features to enhance workflows and speed up testing of self-sovereign identity (SSI) functionality in your project.
 
-- **[Socious](https://socious.io//)** 
+- **[Socious](https://socious.io//)** ![](https://drive.google.com/drive/folders/1fwt09ViIhvSGY13NcdHqzSX3Ei0vxXgt?usp=sharing)
 
   Socious is a decentralized talent marketplace that leverages Hyperledger Identus to issue verified certificates, eliminating the need for background checks. Companies and educational institutions use Socious to issue KYC verifiable credentials as well as work and educational certificates. Using AI, we connect talent with impactful jobs based on verified experience, empowering individuals and organizations to drive positive social and environmental change.
 

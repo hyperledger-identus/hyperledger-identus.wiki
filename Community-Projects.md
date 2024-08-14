@@ -17,7 +17,13 @@ This page presents use case projects and tools that implement or are compatible 
 
 - **[PRISM Sandbox](https://sandbox.atalaprism.io/)** 
 
-  The PRISM sandbox is a developer's tool that accelerates application development with PRISM Agents and Wallet SDKs. It provides powerful features to enhance workflows and speed up testing of self-sovereign identity (SSI) functionality in your project.
+  PRISM Sandbox is a web-based platform designed to accelerate application development with PRISM Agents and Wallet SDKs. It streamlines the testing process and offers key features such as:
+* Seamless Onboarding: Easily register and log in using GitHub or Google accounts.
+* Agent Integration: Integrate URL/API keys to leverage Sandbox Agents in your applications.
+* Comprehensive Code Samples: Access extensive code samples to guide your integration process.
+* Typescript Reference Wallet: Utilize the available Mediator to explore wallet features.
+* Light and Dark Modes: Switch between modes to suit your preference.
+* Easy Wallet Reset: Clear wallet local storage with one click to start a new testing session.
 
 - **[Socious](https://socious.io//)**
 

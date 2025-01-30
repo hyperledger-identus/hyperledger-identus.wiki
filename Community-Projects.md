@@ -7,9 +7,10 @@ This page presents use case projects and tools that implement or are compatible 
 
 - **[Atala Community Maintained projects](https://github.com/atala-community-projects)** 
 
-  The Atala Community Maintained Projects is an open-source initiative where developers collaborate on building features for the Atala Prism Wallet SDK, focusing on self-sovereign identity, DIDComm, and encrypted storage solutions like Pluto Encrypted. It includes demos, database wrappers, and tools for various environments maintained by community members.
+  The Atala Community Maintained Projects is an open-source initiative where developers collaborate on building features for the Identus PRISM Wallet SDK, focusing on self-sovereign identity, DIDComm, and encrypted storage solutions like Pluto Encrypted. It includes demos, database wrappers, and tools for various environments maintained by community members.
 
-- **[Blocktrust.dev](https://blocktrust.dev/#)**  
+- **[Blocktrust.dev](https://blocktrust.dev/#)**
+  
   The Blocktrust is a set of applications/tools that allow you to explore the DID PRISM method and Identus.
   - One tool is an [open web-based analytics tool](https://statistics.blocktrust.dev/) for [DID PRISM method](https://github.com/input-output-hk/prism-did-method-spec/blob/main/w3c-spec/PRISM-method.md). Get insights how DIDs are connected and who drives growth on the Identus platform.
   - Another tool is an [Identity Wallet](https://blocktrust.dev/identitywallet). The first browser-based wallet for your digital identity on the Cardano blockchain. Powered by DID PRISM.
@@ -39,9 +40,17 @@ This page presents use case projects and tools that implement or are compatible 
   NeoPRISM is a lightweight, user-friendly PRISM Node implementation in Rust. Designed for simplicity and efficiency, it enables quick deployment on minimal infrastructure, allowing anyone to host a node within minutes.
 
 
+- **[Identity solution for Autonomous](https://github.com/incubiq/ai_identity )**
+  
+  This show case is a Concept project for Identity solution for Autonomous AIs living on Cardano. [Demo video](https://www.youtube.com/watch?v=RL9bolGYcEU)
 
+- **DID PRISM using CIP-30 Demo**
 
+  This is a showcase, demonstrating how to write or update the `did:prism` identities using the Identus SDK any Cardano wallet (with CIP-30) to submit the transaction directly on Cardano.
 
+- **PRISM VRD Indexer**
+  
+  This is a showcase, demonstrating how to easily read and index all the PRISM operations from Cardano transaction's metadata. In order resolve the `did:prism` and other PRISM structures.
 
 
 

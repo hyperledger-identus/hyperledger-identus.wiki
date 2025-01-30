@@ -10,7 +10,10 @@ This page presents use case projects and tools that implement or are compatible 
   The Atala Community Maintained Projects is an open-source initiative where developers collaborate on building features for the Atala Prism Wallet SDK, focusing on self-sovereign identity, DIDComm, and encrypted storage solutions like Pluto Encrypted. It includes demos, database wrappers, and tools for various environments maintained by community members.
 
 - **[Blocktrust.dev](https://blocktrust.dev/#)**  
-  TBD
+  The Blocktrust is a set of applications/tools that allow you to explore the DID PRISM method and Identus.
+  - One tool is an [open web-based analytics tool](https://statistics.blocktrust.dev/) for [DID PRISM method](https://github.com/input-output-hk/prism-did-method-spec/blob/main/w3c-spec/PRISM-method.md). Get insights how DIDs are connected and who drives growth on the Identus platform.
+  - Another tool is an [Identity Wallet](https://blocktrust.dev/identitywallet). The first browser-based wallet for your digital identity on the Cardano blockchain. Powered by DID PRISM.
+  - OpenPrismNode, is another Blocktrust project. It is a data-ingestion for did:prism operations. [github.com/bsandmann/OpenPrismNode](https://github.com/bsandmann/OpenPrismNode)
 
 - **[DIDComm V2 Mediator Test Suite](https://github.com/input-output-hk/didcomm-v2-mediator-test-suite)**  
   The DIDComm V2 Mediator Test Suite tests mediators' compatibility with DIDCommV2 protocols, including trust-ping, mediator coordination, and message pickup.
